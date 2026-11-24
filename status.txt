@@ -1,0 +1,4 @@
+Server CPU is working well!
+Memory usage: 70
+Memory usage: 70%
+Disk usage: 45%
